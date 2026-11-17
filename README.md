@@ -101,14 +101,7 @@ mingw32-make clean    :: remove build artifacts
 | Block sizes & paddings | `App::LayoutAll()` in `src/draw.cpp` |
 | Default / minimum window size | `wWinMain` and `WM_GETMINMAXINFO` in `src/main.cpp` |
 
-### Regenerating the demo GIF
 
-```powershell
-powershell -ExecutionPolicy Bypass -File record_demo.ps1
-ffmpeg -framerate 4 -i frames\frame_%03d.png ^
-  -filter_complex "[0:v]scale=720:-2:flags=lanczos,split[s0][s1];[s0]palettegen=160[p];[s1][p]paletteuse=dither=bayer" ^
-  demo.gif
-```
 
 ## Hidden Test Feature
 
