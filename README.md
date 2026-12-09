@@ -24,26 +24,6 @@ supports **Per-Monitor DPI v2**: moving the window between monitors with
 different scaling keeps text crisp and the layout correct.
 
 
-## Features
-
-- **Network view** — 5 computers (3 online, 2 offline) with per-host status,
-  IP address and port occupancy (`2/8 ports`).
-- **USB port map** — every host shows all 8 USB slots; occupied slots display
-  the connected device, its type and live status colour, free slots are
-  dashed and labelled `Free`.
-- **Device scanning** — per-device progress bar, current-file ticker,
-  quick-scan profile (~10 s), abortable via the `Stop` button or `Esc`.
-- **Scripted detections** — realistic threat names with severity colours,
-  file paths and per-threat actions: `Delete` / `Quarantine` / `Ignore`.
-- **Security log** — per-device event journal with timestamps, threat badges
-  and quarantine counters.
-- **Parallel scans** — start a scan on one host, switch to another and scan
-  there while the first one is still running.
-- **Hidden test notification** — see [below](#hidden-test-feature).
-- No runtime dependencies: the executable links statically and needs only
-  Windows system DLLs.
-
-
 ## System Requirements
 
 - Windows 10 (1607+) or later, x64
